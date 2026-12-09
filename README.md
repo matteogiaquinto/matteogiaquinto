@@ -1,6 +1,6 @@
 # Matteo Giaquinto
 
-Data Science student interested in **AI, design and digital products**.
+Data Science student interested in **design, digital products and AI**.
 I like turning ideas into things that actually work.
 
 Currently founding a digital company ✨
